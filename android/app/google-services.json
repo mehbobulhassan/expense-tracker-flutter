@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "527217876695",
+    "project_id": "fltttt-second",
+    "storage_bucket": "fltttt-second.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:527217876695:android:ab93e24134cbfd33659a92",
+        "android_client_info": {
+          "package_name": "com.example.expense_tracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCwIwoCFHa2jk_qDdsLpync8APkHm6UWAY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
